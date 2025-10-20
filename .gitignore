@@ -1,0 +1,45 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Env files
+.env
+.env.*
+
+# Django
+db.sqlite3
+/staticfiles/
+/media/
+
+# Migrations (optional to ignore initial)
+# */migrations/__pycache__/
+# */migrations/*.py
+
+# VSCode
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Py test/coverage
+pytest_cache/
+.coverage*
+htmlcov/
+
+# Docker
+*.log
+
+db.sqlite3
+/staticfiles/
+/media/
+
+
+commands.txt
