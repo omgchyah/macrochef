@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Sign up{% endblock %}
+{% block body %}
+<h1>Create your account</h1>
+<form method="post">
+    {% csrf_token %}
+    <p><label>Username</label> {{ form.username }} {{ form.username.errors }}</p>
+    <p><label>First name</label> {{ form.first_name }} {{ form.first_name.errors }}</p>
+    <p><label>Last name</label> {{ form.last_name }} {{ form.last_name.errors }}</p>
+    <p><label>Email</label> {{ form.email }} {{ form.email.errors }}</p>
+    <p><label>Password</label> {{ form.password1 }} {{ form.password1.errors }}</p>
+    <p><label>Confirm password</label> {{ form.password2 }} {{ form.password2.errors }}</p>
+    <button type="submit">Create account</button>
+</form>
+{% endblock %}
